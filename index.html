@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <!-- Display Screen -->
+        <input type="text" id="display" disabled placeholder="0">
+
+        <!-- Buttons Grid -->
+        <div class="buttons">
+            <!-- Top Row: Actions and Division -->
+            <button onclick="clearDisplay()" class="btn-clear">AC</button>
+            <button onclick="deleteLast()" class="btn-operator">DEL</button>
+            <button onclick="appendToDisplay('/')" class="btn-operator">÷</button>
+            <button onclick="appendToDisplay('*')" class="btn-operator">×</button>
+
+            <!-- Number Rows -->
+            <button onclick="appendToDisplay('7')">7</button>
+            <button onclick="appendToDisplay('8')">8</button>
+            <button onclick="appendToDisplay('9')">9</button>
+            <button onclick="appendToDisplay('-')" class="btn-operator">-</button>
+
+            <button onclick="appendToDisplay('4')">4</button>
+            <button onclick="appendToDisplay('5')">5</button>
+            <button onclick="appendToDisplay('6')">6</button>
+            <button onclick="appendToDisplay('+')" class="btn-operator">+</button>
+
+            <button onclick="appendToDisplay('1')">1</button>
+            <button onclick="appendToDisplay('2')">2</button>
+            <button onclick="appendToDisplay('3')">3</button>
+            <button onclick="calculate()" class="btn-equal">=</button>
+
+            <!-- Bottom Row -->
+            <button onclick="appendToDisplay('0')" class="btn-zero">0</button>
+            <button onclick="appendToDisplay('.')">.</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
